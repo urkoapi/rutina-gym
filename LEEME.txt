@@ -1,0 +1,31 @@
+# Rutina Gym — aplicación instalable
+
+## Qué incluye
+- `index.html`: tu rutina original, adaptada para instalarse como aplicación.
+- `manifest.webmanifest`: nombre, icono y configuración de instalación.
+- `sw.js`: caché de la aplicación para abrirla sin conexión después de la primera carga.
+- `icons/`: iconos para Android.
+
+## Publicación gratuita con GitHub Pages
+1. Entra en https://github.com/ e inicia sesión o crea una cuenta.
+2. Crea un repositorio nuevo. Puedes llamarlo `rutina-gym`.
+3. Sube **todo el contenido** de esta carpeta, manteniendo la estructura (index.html, manifest.webmanifest, sw.js e icons).
+4. En el repositorio, entra en **Settings → Pages**.
+5. En **Build and deployment**, elige **Deploy from a branch**.
+6. Selecciona la rama `main` y la carpeta `/ (root)`, y guarda.
+7. Espera a que GitHub Pages publique la web. La dirección será parecida a:
+   `https://TU-USUARIO.github.io/rutina-gym/`
+
+## Instalar en Android con Brave
+1. Abre esa dirección HTTPS en Brave.
+2. Espera a que cargue completamente.
+3. Abre el menú de Brave. Busca **Instalar aplicación** o **Añadir a pantalla de inicio**.
+4. Confirma la instalación.
+
+## Importante
+- La primera visita necesita Internet para descargar la aplicación.
+- Después de que cargue y se registre el modo sin conexión, la interfaz podrá abrirse sin Internet.
+- Los registros se guardan en el almacenamiento local del navegador (localStorage). No borres los datos de Brave ni desinstales la aplicación si quieres conservarlos.
+- Los datos no se sincronizan automáticamente entre dispositivos ni navegadores.
+- El archivo original no se modifica: se conserva la rutina y su lógica. Las fuentes de Google pueden necesitar Internet; si no están disponibles, se usarán fuentes alternativas.
+- GitHub Pages publica el contenido del repositorio en una web accesible públicamente. No incluyas información personal o privada.
